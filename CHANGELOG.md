@@ -20,6 +20,8 @@ First version of `austral/contracts`, the layer 0 package of Austral V4.
 
 ### Changed
 
+- **BREAKING** Every PHP file is in strict mode (`declare(strict_types=1)`): a scalar of the wrong type given to a method of the bundle (an `int` for a `string`, a numeric string for an `int`…) throws a `TypeError` instead of being converted
+
 ### Fixed
 
 ### Removed
