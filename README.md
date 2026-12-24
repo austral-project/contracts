@@ -26,8 +26,8 @@ Requires PHP 8.4 or higher. It is not a Symfony bundle: there is nothing to regi
 |-----------|----------|----------------|
 | `Austral\Contracts\Entity` | `EntityInterface` | entity-bundle (`Entity`) |
 | `Austral\Contracts\Translate` | `TranslateMasterInterface`, `TranslateChildInterface` | entity-translate-bundle |
-| `Austral\Contracts\File` | `FileInterface` | entity-file-bundle |
-| `Austral\Contracts\Domain` | `FilterByDomainInterface` | http-bundle |
+| `Austral\Contracts\File` | `FileInterface`, `CropperInterface` | entity-file-bundle |
+| `Austral\Contracts\Domain` | `FilterByDomainInterface` | domain-bundle |
 | `Austral\Contracts\Link` | `LinkResolverInterface`, `ResolvedLink` | seo-bundle |
 | `Austral\Contracts\Enum` | `PublicationStatus` | — |
 | `Austral\Contracts\Action` | `Action`, `ActionGroup` | used by list-bundle, form-bundle and admin-bundle (`FormAction`) |
