@@ -31,6 +31,7 @@ Requires PHP 8.4 or higher. It is not a Symfony bundle: there is nothing to regi
 | `Austral\Contracts\Link` | `LinkResolverInterface`, `ResolvedLink` | seo-bundle |
 | `Austral\Contracts\Enum` | `PublicationStatus` | — |
 | `Austral\Contracts\Action` | `Action`, `ActionGroup` | used by list-bundle, form-bundle and admin-bundle (`FormAction`) |
+| `Austral\Contracts\Trash` | `TrashableInterface` | the entities of the application or of a bundle; used by trash-bundle |
 
 ### Internal links
 

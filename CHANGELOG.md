@@ -17,6 +17,7 @@ First version of `austral/contracts`, the layer 0 package of Austral V4.
 - `Domain\FilterByDomainInterface` (from http-bundle), with the `DOMAIN_ID_MASTER` constant
 - `Link\LinkResolverInterface` and `Link\ResolvedLink`: internal link resolution, implemented by seo-bundle
 - `Enum\PublicationStatus`: `published`, `unpublished`, `draft`
+- `Trash\TrashableInterface`: marker (no method) of an entity whose deletion may go to the trash (trash-bundle)
 - `Action\Action` and `Action\ActionGroup` (moved from list-bundle `Austral\ListBundle\Action\`, same options and same
   view): an action of a list or of a page, a link or a button (`buildView()`), shared by list-bundle (`ListMapper`),
   form-bundle (`FormMapper::addAction()`) and admin-bundle (`FormAction`)
